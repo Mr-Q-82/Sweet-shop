@@ -1,0 +1,308 @@
+@font-face {
+  font-family: Koodak;
+  src: url(../fonts/B\ Koodak\ Bold_0.ttf) format("true type");
+}
+body {
+  background: linear-gradient(308deg, rgb(121, 16, 232) 0%, rgb(123, 34, 206) 0%, rgb(8, 8, 33) 71%);
+}
+
+body {
+  direction: rtl;
+  font-family: Koodak;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.btn {
+  width: 100px;
+  height: 40px;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(149, 106, 223) 0%, rgb(214, 168, 253) 53%);
+  font-size: 1.2rem;
+  color: #fff;
+  border-radius: 15px;
+  border: none;
+  text-align: center;
+  font-weight: 500;
+}
+.btn:hover {
+  cursor: pointer;
+  width: 120px;
+  height: 40px;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(181, 141, 250) 0%, rgb(193, 135, 243) 53%);
+  transition: 0.5s;
+}
+
+.btn2 {
+  width: 70%;
+  height: 30px;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+  font-size: 1.2rem;
+  color: #fff;
+  border-radius: 15px;
+  border: none;
+  text-align: center;
+  font-weight: 500;
+}
+.btn2 a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+}
+.btn2 a:hover {
+  color: #7af727;
+}
+.btn2:hover {
+  cursor: pointer;
+  background-color: #934cd4;
+}
+
+.top-menu {
+  width: 100%;
+  height: 60px;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+  border: none;
+  display: flex;
+  box-shadow: 0px 1px 30px -4px #888888;
+  margin-bottom: 5px;
+  border-radius: 50px;
+}
+.top-menu .titel-1 {
+  width: 50%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.top-menu .titel-1 h1 {
+  color: #ffffff;
+  font-size: 2rem;
+}
+.top-menu .titel-1 h1:hover {
+  color: #7b22ce;
+  border-bottom: 2px solid #9f4fe9;
+  padding: 1px;
+  transition: 0.5s;
+  cursor: pointer;
+}
+.top-menu .navbar {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.top-menu .navbar li {
+  list-style: none;
+  display: inline-block;
+  margin: 20px;
+}
+.top-menu .navbar li .link-menu {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 1.2rem;
+}
+.top-menu .navbar li .link-menu:hover {
+  color: #7b22ce;
+  border-bottom: 2px solid #9f4fe9;
+  padding: 2px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.poster {
+  width: 100%;
+  height: 350px;
+  background-image: url(../images/1.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+}
+
+.choice {
+  width: 100%;
+  height: 500px;
+  padding-top: 30px;
+  font-size: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0px 1px 30px -4px #929292;
+}
+.choice h2 {
+  text-align: center;
+  color: #9f4fe9;
+  margin-bottom: 0px;
+}
+.choice .box {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.choice .box-choice {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 300px;
+  height: 300px;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+  margin-left: 15px;
+  margin-top: 25px;
+  border-radius: 15px;
+  box-shadow: 5 5px 5px #8f8c8c;
+}
+.choice .box-choice:hover {
+  cursor: pointer;
+  box-shadow: 0px 1px 30px -4px #8f8c8c;
+  border: 5px solid #fff;
+  transition: 0.3s;
+}
+.choice .box-choice:hover h4 {
+  border-bottom: 2px solid #fff;
+  padding: 3px;
+  transition: 0.5s;
+}
+.choice .box-choice img {
+  width: 100px;
+  height: 100px;
+  margin-top: 20px;
+}
+.choice .box-choice p {
+  text-align: justify;
+  margin: 20px;
+  font-size: 18px;
+  padding-bottom: 10px;
+  font-weight: 700;
+}
+.choice .box-choice h4 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 0px;
+}
+
+.products {
+  width: 100%;
+  height: 450px;
+  border-radius: 15px;
+}
+.products h2 {
+  text-align: center;
+  color: #7b22ce;
+  padding-top: 30px;
+  font-size: 2rem;
+  margin-top: 0px;
+}
+.products h2:hover {
+  cursor: pointer;
+  color: #fff;
+  transition: 0.5s;
+}
+
+.products-box {
+  width: 100%;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+.products-box h5 {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 0;
+  font-size: 1rem;
+}
+.products-box p {
+  text-align: center;
+  font-size: 14px;
+  color: #6b6868;
+}
+.products-box .f-box {
+  width: 150px;
+  height: 300px;
+  background: #fff;
+  margin-left: 10px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.products-box .f-box p {
+  text-align: center;
+}
+.products-box .f-box .gra-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 130px;
+  border-radius: 13px;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+}
+.products-box .f-box:hover {
+  cursor: pointer;
+  box-shadow: 0px 1px 30px -4px #b8b8b8;
+  border: 5px solid #fff;
+  transition: 0.3s;
+}
+.products-box .f-box:hover h5 {
+  color: #7b22ce;
+  border-bottom: 1px solid #7b22ce;
+  transition: 0.3s;
+}
+.products-box .f-box:hover .btn2 {
+  width: 90%;
+  transition: 0.5s;
+}
+
+.footer-box {
+  width: 100%;
+  height: 380px;
+  display: flex;
+  justify-content: space-evenly;
+  border-radius: 15px;
+}
+.footer-box .ft-box {
+  height: 95%;
+  width: 200px;
+  border-radius: 15px;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0px 1px 30px -4px #dad9d9;
+  border: 3px solid #fff;
+}
+.footer-box .ft-box:hover {
+  cursor: pointer;
+  box-shadow: 0px 1px 30px -4px #dad9d9;
+  border: 5px solid #7b22ce;
+  transition: 0.5s;
+}
+.footer-box .ft-box:hover h4 {
+  border-bottom: #7b22ce solid 2px;
+  padding: 3px;
+  transition: 0.5s;
+}
+.footer-box .ft-box h4 {
+  font-size: 1.2rem;
+  color: #fff;
+}
+.footer-box .ft-box p {
+  text-align: center;
+  color: #fff;
+  line-height: 30px;
+}
+.footer-box .fo-link {
+  display: flex;
+}
+.footer-box .fo-link a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  padding: 20px;
+  color: #fff;
+}
+.footer-box .fo-link a:hover {
+  border-bottom: 2px solid #7b22ce;
+  padding: 2px;
+  transition: 0.5s;
+}/*# sourceMappingURL=main.css.map */

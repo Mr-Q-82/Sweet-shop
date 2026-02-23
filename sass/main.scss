@@ -1,0 +1,428 @@
+@font-face {
+    font-family: Koodak;
+    src: url(../fonts/B\ Koodak\ Bold_0.ttf) format('true type');
+}
+
+body{
+    background: linear-gradient(308deg,rgba(121, 16, 232, 1) 0%, rgba(123, 34, 206, 1) 0%, rgba(8, 8, 33, 1) 71%);
+}
+
+
+body{
+    direction: rtl;
+    font-family: Koodak;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+// ----------menu---------------
+
+.btn{
+    width: 100px;
+    height: 40px;
+     background-image:linear-gradient(326deg,rgba(2, 0, 36, 1) 0%, rgb(149, 106, 223) 0%, rgb(214, 168, 253) 53%);
+    font-size: 1.2rem;
+    color: #fff;
+    border-radius: 15px;
+    border: none;
+    text-align: center;
+    font-weight: 500;
+
+    &:hover{
+        cursor: pointer;
+         width: 120px;
+           height: 40px;
+            background-image:linear-gradient(326deg,rgba(2, 0, 36, 1) 0%, rgb(181, 141, 250) 0%, rgb(193, 135, 243) 53%);
+            transition: 0.5s;
+       
+    }
+}
+
+
+.btn2{
+
+      width: 70%;
+    height: 30px;
+     background-image:linear-gradient(326deg,rgba(2, 0, 36, 1) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+    
+    font-size: 1.2rem;
+    color: #fff;
+    border-radius: 15px;
+    border: none;
+    text-align: center;
+    font-weight: 500;
+
+    a{
+        text-decoration: none;
+        color: #fff;
+        font-size: 18px;
+
+        &:hover{
+            color: #7af727;
+        }
+    }
+
+    &:hover{
+        cursor: pointer;
+           background-color: #934cd4;
+           
+          
+       
+    }
+
+}
+
+.top-menu{
+    width: 100%;
+    height:60px;
+   background-image:linear-gradient(326deg,rgba(2, 0, 36, 1) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+    border: none;
+    display: flex;
+    box-shadow: 0px 1px 30px -4px #888888;
+    margin-bottom: 5px;
+    border-radius: 50px;
+   
+  .titel-1{
+    width: 50%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+   
+    h1{
+        color:#ffffff;
+        font-size: 2rem;
+        
+        &:hover{
+            color: #7b22ce;
+            border-bottom:2px solid #9f4fe9;
+            padding: 1px;
+            transition: 0.5s;
+            cursor: pointer;
+        }
+    }
+  }
+ 
+    .navbar{
+        width: 50%;
+        height: 100%;
+        // background: #74a897;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         
+        li{
+            list-style: none;
+            display: inline-block;
+            margin: 20px;
+            
+             .link-menu{
+                text-decoration: none;
+                color:  #ffffff;
+                font-size: 1.2rem;
+
+            &:hover{
+            color: #7b22ce;;
+            border-bottom: 2px solid #9f4fe9;
+            padding: 2px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        
+                
+            }
+        }
+
+    
+    }
+  
+}
+// ---------- End menu---------------
+
+
+
+// ----------poster---------
+
+.poster{
+    width: 100%;
+    height: 350px;
+    background-image: url(../images/1.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+
+}
+// -------End poster--------
+
+
+// -----------choice-----------
+
+.choice{
+    width: 100%;
+    height:500px ;
+    // background-image:  linear-gradient(326deg,rgba(2, 0, 36, 1) 0%, rgb(220, 150, 255) 0%, rgb(233, 231, 231) 90%);
+    padding-top: 30px;
+    font-size: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0px 1px 30px -4px #929292;
+
+    h2{
+        text-align: center;
+            color:  #9f4fe9;
+            margin-bottom: 0px;
+    }
+    
+    .box{
+        width: 100%;
+        height: 400px;
+        
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .box-choice{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        width: 300px;
+        height: 300px;
+       background-image:linear-gradient(326deg,rgba(2, 0, 36, 1) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+        margin-left: 15px;
+        margin-top: 25px;
+        border-radius: 15px;
+        box-shadow:5  5px 5px #8f8c8c;
+
+        &:hover{
+            cursor: pointer;
+            box-shadow:0px 1px 30px -4px  #8f8c8c;
+            border: 5px solid #fff;
+            transition: 0.3s;
+
+            h4{
+                border-bottom: 2px solid #fff;
+                padding: 3px;
+                transition: 0.5s;
+            }
+           
+        }
+
+        
+
+        img{
+            width: 100px;
+            height: 100px;
+            margin-top: 20px;
+        
+            
+           
+        }
+
+        p{
+            text-align: justify;
+           margin: 20px;
+           
+            font-size: 18px;
+            padding-bottom: 10px;
+            font-weight: 700;
+        }
+        h4{
+            text-align: center;
+              color:  #ffffff;
+              margin-bottom: 0px;
+        }
+    }
+}
+
+// ----------End choice ---------
+
+
+
+
+// ------------products-----------
+
+.products{
+    width: 100%;
+    height: 450px;
+    //   background-image:  linear-gradient(326deg,rgba(2, 0, 36, 1) 0%, rgb(220, 150, 255) 0%, rgb(233, 231, 231) 90%);
+     border-radius: 15px;
+   
+
+
+    h2{
+        text-align: center;
+        color: #7b22ce;
+        padding-top: 30px;
+        font-size: 2rem;
+        margin-top: 0px;
+
+        &:hover{
+            cursor: pointer;
+            color:#fff;
+            
+            transition: 0.5s;
+            
+        }
+    }
+}
+
+
+.products-box{
+    width: 100%;
+   align-items: center;
+    display: flex;
+    justify-content: center;
+
+
+    h5{
+        text-align: center;
+        margin-top:10px;
+        margin-bottom: 0;
+        font-size: 1rem;
+    }
+
+    p{
+        text-align: center;
+        font-size: 14px;
+        color: #6b6868;
+    }
+
+    .f-box{
+        width: 150px;
+        height: 300px;
+      background:#fff;
+       margin-left: 10px;
+       border-radius: 15px;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+
+
+
+    
+        p{
+                text-align: center;
+            }
+       
+   
+      
+       .gra-box{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 130px;
+        
+         border-radius: 13px;
+        background-image:linear-gradient(326deg,rgba(2, 0, 36, 1) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+
+           
+
+       }
+
+          &:hover{
+            cursor: pointer;
+            box-shadow: 0px 1px 30px -4px  #b8b8b8;
+            border: 5px solid #fff;
+            transition: 0.3s;
+
+            h5{
+                color: #7b22ce;
+                border-bottom: 1px solid #7b22ce;
+                transition: 0.3s;
+
+
+                 
+            }
+               .btn2{
+                 width: 90%;
+                 transition: 0.5s;
+       }
+
+           
+        }
+    }
+}
+
+// --------End products ----------
+
+
+
+// ---------footer---------------
+
+.footer-box{
+    width: 100%;
+    height: 380px;
+//    background: linear-gradient(308deg,rgba(121, 16, 232, 1) 0%, rgba(123, 34, 206, 1) 0%, rgba(8, 8, 33, 1) 71%);
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 15px;
+
+.ft-box{
+    height: 95%;
+    width: 200px;
+      
+      
+    border-radius: 15px;
+    margin-top: 8px;
+     display: flex;
+    align-items: center;
+     flex-direction:column;
+    box-shadow: 0px 1px 30px -4px   #dad9d9;
+            border: 3px solid #fff;
+
+
+
+    &:hover{
+         cursor: pointer;
+            box-shadow: 0px 1px 30px -4px   #dad9d9;
+            border: 5px solid #7b22ce ;
+            transition: 0.5s;
+            h4{
+                  border-bottom:  #7b22ce solid 2px;
+                padding: 3px;
+                 transition: 0.5s;
+            }
+    }
+
+    h4{
+        font-size: 1.2rem;
+        color: #fff;
+       
+    }
+    p{
+        text-align: center;
+        color: #fff;
+        line-height: 30px;
+    }
+
+    
+}
+
+.fo-link{
+    display: flex;
+
+
+
+    a{
+        text-decoration: none;
+        font-size: 1.2rem;
+        padding: 20px;
+        color: #fff;
+        &:hover{
+            border-bottom: 2px solid  #7b22ce;
+            padding: 2px;
+            transition: 0.5s;
+
+        }
+    }
+}
+
+
+}
+
+// --------End footer------------
+
+

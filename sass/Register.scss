@@ -1,0 +1,155 @@
+body{
+     background: linear-gradient(308deg,rgba(123, 34, 206, 1) 0%, rgba(8, 8, 33, 1) 71%);
+}
+
+@font-face {
+    font-family: Koodak;
+    src: url(../fonts/B\ Koodak\ Bold_0.ttf) format('true type');
+}
+
+
+.rg-div{
+    width: 400px;
+    height: 700px;
+   background: rgba(255, 255, 255, 0.1);
+    margin: 0 auto;
+    margin-top: 50px;
+    margin-bottom: 70px;
+      border-radius: 24px;
+     border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 
+        0 0 0 1px rgba(255, 255, 255, 0.1) inset;
+
+
+        h1{
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        h2{
+            margin-top:-25px;
+            margin-bottom: 0px;
+            text-align: center;
+            font-size: 2.5rem;
+            color:#fff
+        }
+
+        p{
+            text-align: center;
+              margin-top:0px;
+            margin-bottom: 0px;
+             color:#fff
+           
+            
+        }
+
+
+         /* Form styles */
+        .form-group {
+            margin-bottom: 24px;
+            position: relative;
+            margin: 0 auto;
+            
+
+        }
+        
+        .form-label {
+            display: block;
+            color: white;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+            margin-top: 8px;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+           margin-right: 8px;
+        }
+        
+        .form-input {
+            width: 90%;
+            padding: 16px 20px;
+            margin-right: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            color: white;
+            font-size: 1rem;
+            font-weight: 400;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            outline: none;
+        }
+        
+        .form-input::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+        
+        .form-input:focus {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.753);
+            box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.2),
+                        0 0 20px rgba(139, 69, 19, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        .form-input:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+         /*End Form styles */
+
+
+
+
+
+
+
+          /* Submit button */
+        .submit-btn {
+            width: 90%;
+            padding: 16px 24px;
+            background: linear-gradient(308deg,rgba(121, 16, 232, 1) 0%, rgba(123, 34, 206, 1) 0%, rgba(8, 8, 33, 1) 71%);
+            border: none;
+            margin-right: 20px;
+            margin-top: 30px;
+            border-radius: 16px;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 15px rgba(139, 69, 19, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(255, 255, 255, 0.445);
+             background-image:linear-gradient(326deg,rgba(2, 0, 36, 1) 0%, rgb(111, 18, 165) 0%, rgb(147, 57, 226) 53%);
+           
+        }
+        
+        .submit-btn:hover::before {
+            left: 100%;
+        }
+        
+        .submit-btn:active {
+            transform: translateY(-1px);
+        }
+
+          /*End Submit button */
+
+
+      }

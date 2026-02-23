@@ -1,0 +1,79 @@
+body {
+  background: linear-gradient(308deg, rgb(121, 16, 232) 0%, rgb(123, 34, 206) 0%, rgb(8, 8, 33) 71%);
+}
+
+.titel-2 {
+  width: 80%;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+  margin: 0 auto;
+  border-radius: 50px;
+}
+.titel-2:hover {
+  width: 100%;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(101, 40, 207) 0%, rgb(163, 84, 233) 53%);
+  transition: 0.5s;
+  cursor: pointer;
+  box-shadow: 0px 1px 30px -4px #7e7d7d;
+}
+.titel-2 .par1 {
+  text-align: center;
+  margin-top: 0px;
+  color: #fff;
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.7rem;
+  color: #fff;
+  margin-bottom: 0;
+}
+
+.p-box {
+  width: 100%;
+  height: 320px;
+  border-radius: 15px;
+}
+.p-box .f-box {
+  margin-top: 10px;
+  border: 2px solid #7b22ce;
+}
+
+.btn3 {
+  width: 100px;
+  height: 30px;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(149, 106, 223) 0%, rgb(214, 168, 253) 53%);
+  font-size: 1rem;
+  color: #fff;
+  border-radius: 15px;
+  border: none;
+  text-align: center;
+  font-weight: 700;
+  margin-left: 30px;
+}
+.btn3:hover {
+  cursor: pointer;
+  width: 120px;
+  box-shadow: 0px 1px 30px -4px #dad9d9;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+  transition: 0.5s;
+}
+
+.btn-box {
+  width: 60%;
+  height: 50px;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(181, 141, 250) 0%, rgb(141, 43, 228) 53%);
+  display: flex;
+  margin: 0 auto;
+  margin-bottom: 10px;
+  border-radius: 50px;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.btn-box:hover {
+  width: 100%;
+  background-image: linear-gradient(326deg, rgb(2, 0, 36) 0%, rgb(101, 40, 207) 0%, rgb(163, 84, 233) 53%);
+  transition: 0.5s;
+  cursor: pointer;
+  box-shadow: 0px 1px 30px -4px #7e7d7d;
+}/*# sourceMappingURL=products.css.map */
